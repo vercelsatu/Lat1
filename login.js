@@ -6,10 +6,10 @@
 // =====================================
 
 const SUPABASE_URL =
-"https://trpvazwuwcvpcxuqivta.supabase.co";
+"https://wloppmajabpqqxzatzbu.supabase.co";
 
 const SUPABASE_ANON_KEY =
-"sb_publishable_2vlKBIH5m5CopZlxZIYY4A_Ig5FT0yf";
+"sb_publishable_YzqyXee1k7Cd0FaPFjI0rA_aeHRF6_h";
 
 const db = window.supabase.createClient(
     SUPABASE_URL,
